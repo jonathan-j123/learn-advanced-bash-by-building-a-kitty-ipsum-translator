@@ -69,3 +69,6 @@ echo $NAME
 echo Jonathan
 echo Jonathan
 echo $NAME
+echo Jonathan1
+echo $NAME
+cat
