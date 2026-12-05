@@ -61,3 +61,4 @@ echo hello bash > stdout.txt
 echo hello bashss > stdout.txt
 echo hello bash > stdout.txt
 read NAME > stdin.txt
+echo $NAME
