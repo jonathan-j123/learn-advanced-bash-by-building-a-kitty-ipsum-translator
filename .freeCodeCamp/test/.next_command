@@ -107,3 +107,11 @@ cat kitty_ipsum_1.txt
 wc -b kitty_ipsum_1.txt
 wc -c kitty_ipsum_1.txt
 cat kitty_ipsum_1.txt
+echo
+wc -w
+wc -w
+echo "Hello"
+cat kitty_ipsum_1.txt
+cat kitty_ipsum_1.txt
+cat kitty_ipsum_1.txt
+wc < kitty_ipsum_1.txt
