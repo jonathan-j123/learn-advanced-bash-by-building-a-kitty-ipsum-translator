@@ -72,3 +72,4 @@ echo $NAME
 echo Jonathan1
 echo $NAME
 cat
+cat name.txt
