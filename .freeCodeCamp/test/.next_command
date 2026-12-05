@@ -77,3 +77,5 @@ cat < name.txt
 echo Jonathan
 touch script.sh
 chmod +x script.sh
+read NAME
+__vsc_prompt_cmd_original
