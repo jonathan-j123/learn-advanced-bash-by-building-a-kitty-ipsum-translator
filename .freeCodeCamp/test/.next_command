@@ -43,3 +43,6 @@ echo hello bash
 redirect kitty_ipsum_1.txt
 echo hello bash > stdout.txt
 echo hello bash >> stdout.txt
+echo hello bash > stdout.txt
+echo hello bash >> stdout.txt
+echo hello bash > stdout.txt
