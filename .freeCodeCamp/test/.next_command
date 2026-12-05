@@ -40,3 +40,5 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello world
 echo hello bash
+redirect kitty_ipsum_1.txt
+echo hello bash > stdout.txt
