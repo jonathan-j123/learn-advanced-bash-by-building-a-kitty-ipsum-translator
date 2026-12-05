@@ -55,3 +55,9 @@ bad_command 2> stderr.txt
 bad_command > stderr.txt
 bad_command 2> stderr.txt
 echo hello bash > stdout.txt
+echo hello bash > stdout.txt
+echo hello bash > stdout.txt
+echo hello bash > stdout.txt
+echo hello bashss > stdout.txt
+echo hello bash > stdout.txt
+read NAME > stdin.txt
