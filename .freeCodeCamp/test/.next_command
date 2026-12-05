@@ -50,3 +50,5 @@ echo hello bash > stdout.txt
 bad_command
 stderr.txtbad_command > stderr.txt
 bad_command > stderr.txt
+bad_command > stderr.txt
+bad_command 2> stderr.txt
