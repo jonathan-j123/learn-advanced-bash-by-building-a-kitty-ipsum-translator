@@ -80,3 +80,4 @@ chmod +x script.sh
 read NAME
 __vsc_prompt_cmd_original
 ./script.sh
+echo HOhoho
