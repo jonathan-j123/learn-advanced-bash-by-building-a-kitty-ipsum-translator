@@ -300,3 +300,4 @@ cat $1
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 cat $1
+./translate.sh kitty_ipsum_1.txt
