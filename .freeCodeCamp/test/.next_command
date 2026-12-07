@@ -294,3 +294,9 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ./translate.sh kitty_ipsum_1.txt
 ./translate.sh kitty_ipsum_1.txt
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cat $1
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cat $1
